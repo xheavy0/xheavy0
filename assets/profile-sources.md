@@ -1,6 +1,6 @@
 # Profile sources
 
-Project inventory checked on 2026-10-10. Toolbox updated on 2026-12-23. The README remains one self-contained SVG. Source files are read for descriptions and branding; they are not executed.
+Project list and toolbox updated on 2026-12-23. The README remains one self-contained SVG. Source files are read for descriptions and branding; they are not executed.
 
 ## Design
 
@@ -17,21 +17,28 @@ The initial palette came from the dark tokens in [ThreadMap](https://github.com/
 
 Fonts: Inter for body text, Source Serif 4 for headings, JetBrains Mono for annotations. The same self-hosted WOFF2 files used by ThreadMap are embedded in the SVG. Their OFL licenses are in `font-licenses/`. No external font requests are needed.
 
-The technology toolbox opens the page. Security Tool Development follows with Aegis GRC, Trellis, Aegis Helpdesk and Aegis Website. The Thread ecosystem includes four featured apps and 17 additional projects. Experiments and utilities follow. The background glow and card highlights respect reduced-motion preferences.
+The technology toolbox opens the page. Security Tool Development follows with Aegis GRC, Trellis, Aegis Helpdesk and Aegis Website. The Thread ecosystem includes four featured apps and 18 additional projects. Two Stream Deck plugins follow, AI Usage and WoW Control. The background glow and card highlights respect reduced-motion preferences.
 
 ## Project inventory
 
-All 18 current GitHub repositories whose names begin with Thread were inspected: Threadforge, Thread-Releases, ThreadToolbox, Threadmap, Threadshot, Threadbots, ThreadAccount, Threadplan, Threadstorage, ThreadVoice, Threadnote, ThreadforgeMobile, ThreadstorageIOS, ThreadstorageAndroid, ThreadOS, ThreadAura, ThreadCalendar and ThreadMail.
+The four featured apps are Threadforge, Threadnote, ThreadVoice and ThreadToolbox. The catalog continues with Threadforge Mobile, ThreadCalendar, Threadplan, ThreadMail, ThreadStorage, Threadshot, ThreadAura, Threadlendar Dock, Thread Releases, ThreadMap, ThreadAccount, ThreadBots, ThreadStorage Android, ThreadLens, ThreadPlay, ThreadGrab, ThreadCode and ThreadFolio.
 
-Added: ThreadToolbox, ThreadMap, ThreadAccount, ThreadBots, ThreadStorage Android, ThreadStorage iOS and Thread Releases. Local projects also added: ThreadLens, Threadspace Website and Threadforge's Stream Deck plugin. Existing ThreadSpace remains included.
+The new cards use the projects' own artwork. ThreadPlay and ThreadGrab descriptions come from their GitHub READMEs. ThreadCode and ThreadFolio were checked against the local READMEs, application manifests and GitHub descriptions. Titles follow the repository names.
+
+| Project | Icon source |
+| --- | --- |
+| ThreadPlay | `ThreadPlay/src-tauri/icons/128x128.png` |
+| ThreadGrab | `ThreadGrab/src-tauri/icons/128x128.png` |
+| ThreadCode | `ThreadCode/public/brand.png` |
+| ThreadFolio | `ThreadFolio/src-tauri/icons/128x128.png` |
 
 Trellis is described only as a GRC project for a private company with development ongoing in parallel, based on the user's statement. `trellis-logo.svg` recreates the supplied reference as eight rounded diagonal bars; it contains no phone screenshot, company name or invented product features.
 
-Threadplan now mentions Android and Windows; its README documents the Tauri Windows foundation. ThreadOS remains explicitly research/planning, with Debian 13 / Xfce rather than the previous KDE description. Threadforge Rust and Aegis-2 remain excluded as requested.
+Threadplan now mentions Android and Windows; its README documents the Tauri Windows foundation. Threadforge Rust and Aegis-2 remain excluded as requested.
 
 ## Logos
 
-The user supplied `ThreadSpace_Icon_System_Reference.png` after the repository audit and explicitly requested these new colored icons, excluding Aegis. That reference is now authoritative for matching Thread products. `thread-icon-system-reference.png` is a byte-for-byte project copy, SHA-256 `1ace78cf3d604c90df6832ea18e652089cb5ca417303afc46972cc6067444776`.
+The supplied icon sheet provides the colored marks for the matching Thread products. Aegis retains its own logo. `thread-icon-system-reference.png` is a byte-for-byte project copy, SHA-256 `1ace78cf3d604c90df6832ea18e652089cb5ca417303afc46972cc6067444776`.
 
 The SVG embeds the reference once and uses clipped SVG viewports for each icon. The original PNG is not cropped, resampled, repainted or otherwise edited. Labels and neighboring icons are excluded from the icon viewports. Aegis keeps its eagle asset and Trellis keeps its lattice mark. The supplied AEGIS tile is intentionally unused.
 
@@ -40,15 +47,15 @@ The SVG embeds the reference once and uses clipped SVG viewports for each icon. 
 | Threadforge / Mobile | TF orange-red / FM amber |
 | Threadshot / Threadnote / Threadplan | TS pink-red / TN yellow / TP green |
 | ThreadVoice / ThreadCalendar | TV purple / TC blue |
-| ThreadMail / ThreadStorage including Android and iOS | TM blue / TS cyan |
+| ThreadMail / ThreadStorage including Android | TM blue / TS cyan |
 | ThreadAura / Threadlendar Dock | TA purple / TL blue (ThreadLander tile) |
 | ThreadToolbox / Thread Releases | TB orange (ThreadBox tile, shared with the download hub) |
 | ThreadAccount / ThreadBots | TA pink (ThreadAccounts tile) / TB purple |
-| ThreadMap / ThreadOS | TM amber-orange / TO teal |
-| ThreadSpace / Threadspace Website | The silver T from the reference header |
-| iOS Simulator | TS blue-purple from ThreadSim, mapped to the existing simulator card |
+| ThreadMap | TM amber-orange |
 
-ThreadLens uses its current approved lilac **TL** master from `F:/coding/Github_Repos/ThreadLens/public/brand/threadlens.svg`, copied unchanged to `threadlens-logo.svg` and embedded with namespaced SVG IDs. Threadforge Stream Deck, AI Usage and WoW Control keep their existing marks because they have no matching tile in the supplied sheet. ThreadAlert and ThreadDiscovery are not added as projects: the sheet supplies icons but no project descriptions, and neither is part of the inspected project inventory.
+ThreadLens uses its current approved lilac **TL** master from `F:/coding/Github_Repos/ThreadLens/public/brand/threadlens.svg`, copied unchanged to `threadlens-logo.svg` and embedded with namespaced SVG IDs. ThreadAlert and ThreadDiscovery are not added as projects: the sheet supplies icons but no project descriptions, and neither is part of the inspected project inventory.
+
+AI Usage and WoW Control use the original `imgs/plugin/category-icon@2x.png` files from their Stream Deck plugin packages. Their descriptions reflect the actions in each plugin’s `manifest.json`.
 
 ### Repository assets used before the supplied branding
 
@@ -64,21 +71,17 @@ The prior audit below records the repository assets that were checked before the
 | ThreadCalendar | `src/renderer/assets/calendar-logo.png`, the current renderer asset |
 | Threadplan | 128px PNG in `src-tauri/icons/icon.ico`; current supplied calendar/ribbon logo validated for Android and Windows |
 | ThreadMail | `public/app-icon.png`, identical to the active `app-logo.png` blob |
-| ThreadStorage / Android / iOS | `src-tauri/icons/128x128.png`; all three checked trees share this branding asset |
+| ThreadStorage / Android | `src-tauri/icons/128x128.png` |
 | Threadshot | 128px PNG in `build/threadshot.ico`, generated from `build/threadshot-logo.png` |
 | ThreadAura | `src-tauri/icons/128x128.png`, packaged from the current logo |
-| ThreadSpace | Local `apps/threadspace-web/src/assets/threadspace-logo.png` |
 | ThreadToolbox | `build/icon.png`, generated from the current `public/branding/toolbox.png` |
 | ThreadAccount | 128px PNG in `public/assets/app-icon.ico`; the active app uses the matching PNG, rather than the placeholder SVG |
 | ThreadBots | `src-tauri/icons/128x128.png`, generated from `src/assets/logo.png` |
 | ThreadMap | `packages/desktop/build/icon.svg`; internal SVG IDs are namespaced |
 | ThreadLens | Superseded magnifying-glass mark; now uses the approved lilac TL master documented above |
-| Threadspace Website | The two crossed ellipses from `src/components/Brand.tsx` |
-| Threadforge Stream Deck | `com.threadforge.streamdeck.sdPlugin/imgs/plugin.png`, referenced by its manifest |
-| AI Usage / WoW Control | Existing embedded images match the current manifest category-icon PNGs byte-for-byte |
 | Thread Releases | Uses the Toolbox catalog icon as a distribution-hub illustration, not a separate claimed application logo |
 
-Threadlendar Dock and iOS Simulator now use the supplied ThreadLander and ThreadSim tiles. Their project names and descriptions remain unchanged. Aegis Website's remote repository is unavailable, so its local interface asset was checked instead.
+Threadlendar Dock uses the supplied ThreadLander tile. Aegis Website's remote repository is unavailable, so its local interface asset was checked instead.
 
 The historical Phosphor MIT license is retained in `font-licenses/`; the profile now uses ThreadLens's branded TL master.
 
@@ -88,14 +91,14 @@ The toolbox now groups 24 languages and scripts above a separate row of 11 devel
 
 | Language / format | Evidence |
 | --- | --- |
-| JavaScript | `ThreadLens/server/index.mjs`; `ios-simulator-for-windows/electron/store.js` |
+| JavaScript | `ThreadLens/server/index.mjs`, `ThreadFolio/src/main.js` |
 | Rust | `Threadstorage/src-tauri/src/settings.rs`; `ThreadAura/src-tauri/src/winrt.rs` |
 | Kotlin | Threadforge Mobile `app/src/main`; Threadplan `modules/threadplan-system/android/src/main/java/com/threadplan/system/WidgetModel.kt` |
-| Go | `ThreadstorageIOS/mobile-engine/peerclient/client.go`, also shared with Android |
-| Swift | `ThreadstorageIOS/src-tauri/mobile-runtime/ios/Sources/ExamplePlugin.swift`, actual native storage/keychain/transfer implementation |
-| Lua | `Elgato WOW Plugin/wow-addon/StreamDeckWoW/StreamDeckWoW.lua` |
-| Python | `Threadforge/scripts/package-vscode.py`; `ThreadstorageIOS/scripts/verify-ios-ipa.py` |
-| Bash | `Threadspace/scripts/backup-postgres.sh`; `cee-grc-tool/deploy/release.sh` |
+| Go | `ThreadstorageAndroid/mobile-engine/peerclient/client.go` |
+| Swift | `ThreadstorageAndroid/src-tauri/mobile-runtime/ios/Sources/ExamplePlugin.swift` implements native storage and transfer functions |
+| Lua | `Elvui-Heavys ui/HeavysUI.lua` |
+| Python | `Threadforge/scripts/package-vscode.py`; `Threadplan/scripts/generate-theme-assets.py` |
+| Bash | `cee-grc-tool/deploy/release.sh` |
 | HTML / CSS | ThreadLens `index.html`, `src/styles.css`; Thread web interfaces |
 | C / Objective-C | Audio output controls in `host/audio/output.c` and macOS virtual display support in `host/virtual_display/mac.m` |
 | C++ / C# | Windows virtual camera in `vcam/TvaliCam.cpp` and widget drawing code in `windows/AIUsage/Draw.cs` |
