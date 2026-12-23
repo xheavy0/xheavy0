@@ -17,7 +17,7 @@ The initial palette came from the dark tokens in [ThreadMap](https://github.com/
 
 Fonts: Inter for body text, Source Serif 4 for headings, JetBrains Mono for annotations. The same self-hosted WOFF2 files used by ThreadMap are embedded in the SVG. Their OFL licenses are in `font-licenses/`. No external font requests are needed.
 
-The existing card drawing style, technology-logo toolbox and 400 × 400 portrait size are retained. The portrait is now at x=584, y=83, lowered 15 pixels from the previous preview. Hero tags read GRC, Desktop & Mobile and Connected Tools. The HUD now has stronger coral/blue ambient light, a drifting background glow, travelling featured-card edge highlights, and a moving hero signal. All new motion respects reduced-motion preferences. Aegis GRC, Trellis, Aegis Helpdesk and Aegis Website now share the dedicated four-card **Security Tool Development** section. Thread tools follow in their own section: four featured apps and 17 additional projects. Thread Releases moves into that ecosystem, while Toolbox becomes a featured app. HUD circuits follow the regrouped sections. Reduced-motion handling is retained. The portrait source PNG is unchanged.
+The technology toolbox opens the page. Security Tool Development follows with Aegis GRC, Trellis, Aegis Helpdesk and Aegis Website. The Thread ecosystem includes four featured apps and 17 additional projects. Experiments and utilities follow. The background glow and card highlights respect reduced-motion preferences.
 
 ## Project inventory
 
@@ -33,7 +33,7 @@ Threadplan now mentions Android and Windows; its README documents the Tauri Wind
 
 The user supplied `ThreadSpace_Icon_System_Reference.png` after the repository audit and explicitly requested these new colored icons, excluding Aegis. That reference is now authoritative for matching Thread products. `thread-icon-system-reference.png` is a byte-for-byte project copy, SHA-256 `1ace78cf3d604c90df6832ea18e652089cb5ca417303afc46972cc6067444776`.
 
-The SVG embeds the reference once and uses clipped SVG viewports for each icon. The original PNG is not cropped, resampled, repainted or otherwise edited. Labels and neighboring icons are excluded from the icon viewports. Aegis keeps its eagle asset, Trellis keeps its lattice mark, and the portrait keeps its grayscale filter. The supplied AEGIS tile is intentionally unused.
+The SVG embeds the reference once and uses clipped SVG viewports for each icon. The original PNG is not cropped, resampled, repainted or otherwise edited. Labels and neighboring icons are excluded from the icon viewports. Aegis keeps its eagle asset and Trellis keeps its lattice mark. The supplied AEGIS tile is intentionally unused.
 
 | Current project | Supplied icon |
 | --- | --- |
