@@ -1,6 +1,6 @@
 # Profile sources
 
-Checked on 2026-10-10. The README remains one self-contained SVG. Source files are read for descriptions and branding; they are not executed.
+Project inventory checked on 2026-10-10. Toolbox updated on 2026-12-23. The README remains one self-contained SVG. Source files are read for descriptions and branding; they are not executed.
 
 ## Design
 
@@ -84,7 +84,7 @@ The historical Phosphor MIT license is retained in `font-licenses/`; the profile
 
 ## Additional languages and scripting
 
-The toolbox adds JavaScript, Rust, Kotlin, Go, Swift, Lua, Python and Bash, plus HTML and CSS. Java and TypeScript remain in the original row. Languages were checked against local application and support-script source; Python and Bash represent automation/deployment, while HTML and CSS represent web UI. No language was inferred from a dependency name or a downloaded library.
+The toolbox now groups 24 languages and scripts above a separate row of 11 development tools. Java, TypeScript and PowerShell moved from the original tool strip into the language grid. HTML and CSS cover web interfaces. The inventory is based on application code, database migrations, shaders and support scripts. It excludes dependencies, design references and generated build files.
 
 | Language / format | Evidence |
 | --- | --- |
@@ -97,5 +97,11 @@ The toolbox adds JavaScript, Rust, Kotlin, Go, Swift, Lua, Python and Bash, plus
 | Python | `Threadforge/scripts/package-vscode.py`; `ThreadstorageIOS/scripts/verify-ios-ipa.py` |
 | Bash | `Threadspace/scripts/backup-postgres.sh`; `cee-grc-tool/deploy/release.sh` |
 | HTML / CSS | ThreadLens `index.html`, `src/styles.css`; Thread web interfaces |
+| C / Objective-C | Audio output controls in `host/audio/output.c` and macOS virtual display support in `host/virtual_display/mac.m` |
+| C++ / C# | Windows virtual camera in `vcam/TvaliCam.cpp` and widget drawing code in `windows/AIUsage/Draw.cs` |
+| HLSL / Metal | HDR conversion in `host/capture/dxgi/hdr.hlsl` and video rendering in `metal/video.metal` |
+| SQL / PL/pgSQL | PostgreSQL schema migrations and the function in `db/changelog/274-tenant-rls.sql` |
+| PowerShell / Batch / VBScript | Packaging in `package.ps1`, the `ThreadAccount.cmd` launcher and the `ThreadMeter.vbs` tray launcher |
+| NSIS | Windows installer hooks in `Threadbots/src-tauri/nsis/hooks.nsh` |
 
-The new colored tiles use the same [Skill Icons](https://github.com/tandpfun/skill-icons) family as the original technology row, read as SVG source from its official repository's `icons/` directory. They are embedded as data URLs, with no network requests when viewing the README. Its MIT license is at `font-licenses/skill-icons-MIT.txt`. Claude's starburst uses `#D97757`, matching the existing `Threadforge/public/providers/claude-color.svg` asset; its original outline is retained.
+C, C++ and C# use the original [Skill Icons](https://github.com/tandpfun/skill-icons) SVGs (`C.svg`, `CPP.svg` and `CS.svg`). Objective-C, HLSL, Metal, SQL, PL/pgSQL, Batch, VBScript and NSIS use custom vector marks. The remaining tiles reuse the existing artwork. All icons are embedded in the profile SVG. The Skill Icons MIT license is at `font-licenses/skill-icons-MIT.txt`. Claude's starburst uses `#D97757`, matching the existing `Threadforge/public/providers/claude-color.svg` asset; its original outline is retained.
